@@ -1,14 +1,14 @@
 {
-  "best_price_czk": 41931,
+  "best_price_czk": 39853,
   "best_key": [
     "2027-05-13",
     "2027-05-19",
     "PRG",
-    "JFK",
+    "EWR",
     "EWR",
     "KRK",
     6
   ],
-  "last_checked_at_utc": "2026-12-25T13:59:53+00:00",
+  "last_checked_at_utc": "2026-12-28T16:55:11+00:00",
   "threshold_alerted": false
 }
